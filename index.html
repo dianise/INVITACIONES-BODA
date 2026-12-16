@@ -8,7 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Ballet&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
 * { box-sizing: border-box; }
@@ -53,28 +53,32 @@ body {
     linear-gradient(125deg, #fbf0e5, #fffaf0 48%, #f0eee8);
 }
 
+/* INICIALES */
 .initials {
   display: flex;
   justify-content: center;
   align-items: center;
   white-space: nowrap;
-  color: #172e50;
-  font-family: 'Great Vibes', cursive;
-  line-height: 1;
   width: 100%;
+  color: #172e50;
+  font-family: 'Ballet', cursive;
+  line-height: 1;
   margin: 0;
+  gap: 24px;
 }
 
 .initials .letter {
-  font-size: clamp(115px, 25vw, 155px);
+  font-size: clamp(125px, 27vw, 165px);
 }
 
 .initials .amp {
-  font-size: clamp(65px, 14vw, 85px);
-  margin: 0 -7px;
-  transform: translateY(5px);
+  font-family: 'Ballet', cursive;
+  font-size: clamp(65px, 13vw, 80px);
+  margin: 0;
+  transform: translateY(8px);
 }
 
+/* LINEAS Y CORAZÓN */
 .ornament {
   width: 82%;
   display: flex;
@@ -101,6 +105,7 @@ body {
   color: transparent;
 }
 
+/* TEXTOS */
 .subtitle {
   font-size: 19px;
   letter-spacing: 4px;
@@ -125,6 +130,7 @@ body {
   margin: 12px 0;
 }
 
+/* BOTÓN */
 .button {
   display: inline-block;
   width: 90%;
@@ -146,13 +152,20 @@ body {
     min-height: 760px;
     padding: 30px 14px;
   }
+
+  .initials {
+    gap: 18px;
+  }
+
   .subtitle {
     font-size: 15px;
     letter-spacing: 2.5px;
   }
+
   .message {
     font-size: 29px;
   }
+
   .button {
     font-size: 19px;
     letter-spacing: 2px;
@@ -175,7 +188,9 @@ body {
       <span class="heart">♥</span>
     </div>
 
-    <div class="subtitle">Tenemos algo especial para ti</div>
+    <div class="subtitle">
+      Tenemos algo especial para ti
+    </div>
 
     <p class="message">
       Nos hace mucha ilusión<br>
