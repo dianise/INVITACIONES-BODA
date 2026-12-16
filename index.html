@@ -1,13 +1,147 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nuestra boda | Diana & Cristian</title>
+  <title>Una invitación especial | D & C</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+      background:
+        radial-gradient(ellipse at top left, rgba(194, 165, 151, 0.13), transparent 35%),
+        radial-gradient(ellipse at bottom right, rgba(112, 139, 163, 0.12), transparent 38%),
+        #eee7da;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: #293f58;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 450px;
+      padding: 18px;
+      background: #f8f4eb;
+      border: 1px solid #c9bda9;
+      box-shadow: 0 12px 35px rgba(41, 63, 88, 0.10);
+    }
+
+    .inner {
+      border: 1px solid #d9cfbf;
+      padding: 42px 20px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at top left, rgba(185, 139, 143, 0.07), transparent 30%),
+        radial-gradient(ellipse at bottom right, rgba(100, 125, 151, 0.08), transparent 32%),
+        #faf7ef;
+    }
+
+    .initials {
+      font-family: 'Great Vibes', cursive;
+      font-size: 78px;
+      line-height: 1.2;
+      color: #293f58;
+      margin: 0;
+    }
+
+    .ornament {
+      width: 65px;
+      height: 1px;
+      background: #b69b8e;
+      margin: 22px auto 28px;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #293f58;
+      margin-bottom: 25px;
+    }
+
+    .message {
+      font-size: 23px;
+      line-height: 1.5;
+      font-weight: 400;
+      color: #344b64;
+      margin: 0 auto 25px;
+      max-width: 320px;
+    }
+
+    .guest {
+      font-family: 'Great Vibes', cursive;
+      font-size: 45px;
+      color: #293f58;
+      margin: 18px 0 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 30px;
+      background: #293f58;
+      color: #faf7ef;
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
+      letter-spacing: 1.5px;
+      border-radius: 2px;
+    }
+
+    .small-detail {
+      width: 35px;
+      height: 1px;
+      background: #b69b8e;
+      margin: 30px auto 0;
+    }
+
+    @media (max-width: 480px) {
+      .initials { font-size: 68px; }
+      .message { font-size: 21px; }
+      .guest { font-size: 40px; }
+      .inner { padding: 35px 14px; }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Diana & Cristian</h1>
-  <p>¡Nos hace mucha ilusión compartir este día contigo!</p>
-  <p>Muy pronto encontrarás aquí tu invitación.</p>
+  <main class="card">
+    <div class="inner">
+
+      <div class="initials">D & C</div>
+
+      <div class="ornament"></div>
+
+      <div class="subtitle">
+        Tenemos algo especial para ti
+      </div>
+
+      <p class="message">
+        Nos hace mucha ilusión compartir ese día contigo.
+      </p>
+
+      <div class="guest">Joseph y July</div>
+
+      <a class="button"
+         href="https://invitacionesboda.rubenespinosa380.workers.dev/Boda%20DyC%20Milo%20y%20July">
+        Abrir mi invitación
+      </a>
+
+      <div class="small-detail"></div>
+
+    </div>
+  </main>
 </body>
 </html>
