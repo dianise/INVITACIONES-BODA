@@ -8,7 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Ballet&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
 * { box-sizing: border-box; }
@@ -53,7 +53,7 @@ body {
     linear-gradient(125deg, #fbf0e5, #fffaf0 48%, #f0eee8);
 }
 
-/* INICIALES */
+/* INICIALES D & C */
 .initials {
   display: flex;
   justify-content: center;
@@ -61,21 +61,23 @@ body {
   white-space: nowrap;
   width: 100%;
   color: #172e50;
-  font-family: 'Ballet', cursive;
+  font-family: 'Pinyon Script', cursive;
   line-height: 1;
   margin: 0;
-  gap: 24px;
+  gap: 12px;
 }
 
 .initials .letter {
-  font-size: clamp(125px, 27vw, 165px);
+  font-family: 'Pinyon Script', cursive;
+  font-size: clamp(120px, 25vw, 155px);
 }
 
 .initials .amp {
-  font-family: 'Ballet', cursive;
-  font-size: clamp(65px, 13vw, 80px);
-  margin: 0;
-  transform: translateY(8px);
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(54px, 11vw, 70px);
+  margin: 0 3px;
+  transform: translateY(9px);
 }
 
 /* LINEAS Y CORAZÓN */
@@ -154,7 +156,11 @@ body {
   }
 
   .initials {
-    gap: 18px;
+    gap: 8px;
+  }
+
+  .initials .letter {
+    font-size: clamp(110px, 26vw, 135px);
   }
 
   .subtitle {
