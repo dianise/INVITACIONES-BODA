@@ -8,110 +8,124 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
       min-height: 100vh;
+      padding: 22px 12px;
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 25px;
       background:
-        radial-gradient(ellipse at top left, rgba(194, 165, 151, 0.13), transparent 35%),
-        radial-gradient(ellipse at bottom right, rgba(112, 139, 163, 0.12), transparent 38%),
-        #eee7da;
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      color: #293f58;
+        radial-gradient(ellipse at 8% 10%, rgba(190,145,135,.12), transparent 35%),
+        radial-gradient(ellipse at 95% 90%, rgba(90,119,148,.13), transparent 38%),
+        #eee5d7;
+      color: #172f50;
+      font-family: 'Cormorant Garamond', serif;
     }
 
     .card {
       width: 100%;
-      max-width: 450px;
-      padding: 18px;
-      background: #f8f4eb;
-      border: 1px solid #c9bda9;
-      box-shadow: 0 12px 35px rgba(41, 63, 88, 0.10);
+      max-width: 510px;
+      padding: 9px;
+      background: #f8f0e4;
+      border: 2px solid #344b68;
+      box-shadow: 0 8px 28px rgba(35,48,66,.12);
     }
 
     .inner {
-      border: 1px solid #d9cfbf;
-      padding: 42px 20px;
+      min-height: 850px;
+      padding: 38px 22px 30px;
+      border: 1px solid #b58e84;
+      outline: 1px solid #344b68;
+      outline-offset: -7px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      align-items: center;
       text-align: center;
       background:
-        radial-gradient(ellipse at top left, rgba(185, 139, 143, 0.07), transparent 30%),
-        radial-gradient(ellipse at bottom right, rgba(100, 125, 151, 0.08), transparent 32%),
-        #faf7ef;
+        radial-gradient(ellipse at top left, rgba(210,174,155,.10), transparent 40%),
+        radial-gradient(ellipse at bottom right, rgba(125,150,170,.10), transparent 40%),
+        #fbf5eb;
     }
 
     .initials {
-      font-family: 'Great Vibes', cursive;
-      font-size: 78px;
-      line-height: 1.2;
-      color: #293f58;
+      font-family: 'Pinyon Script', cursive;
+      font-size: clamp(100px, 22vw, 155px);
+      line-height: 1;
+      color: #172f50;
       margin: 0;
     }
 
     .ornament {
-      width: 65px;
+      width: 82%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      color: #bd938a;
+      font-size: 30px;
+      line-height: 1;
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
       height: 1px;
-      background: #b69b8e;
-      margin: 22px auto 28px;
+      flex: 1;
+      background: linear-gradient(90deg, #bd938a, #344b68);
     }
 
     .subtitle {
-      font-size: 16px;
-      letter-spacing: 2.5px;
+      font-size: 19px;
+      letter-spacing: 4px;
       text-transform: uppercase;
-      color: #293f58;
-      margin-bottom: 25px;
+      color: #172f50;
+      margin: 5px 0;
     }
 
     .message {
-      font-size: 23px;
-      line-height: 1.5;
-      font-weight: 400;
-      color: #344b64;
-      margin: 0 auto 25px;
-      max-width: 320px;
+      max-width: 390px;
+      font-size: 34px;
+      line-height: 1.12;
+      color: #172f50;
+      margin: 0;
     }
 
     .guest {
-      font-family: 'Great Vibes', cursive;
-      font-size: 45px;
-      color: #293f58;
-      margin: 18px 0 30px;
+      font-family: 'Pinyon Script', cursive;
+      font-size: clamp(57px, 13vw, 82px);
+      line-height: 1.1;
+      color: #172f50;
+      margin: 0;
     }
 
     .button {
       display: inline-block;
-      padding: 14px 30px;
-      background: #293f58;
-      color: #faf7ef;
+      width: 88%;
+      padding: 17px 10px;
+      background: linear-gradient(110deg, #263e5e, #172f50);
+      color: #fffaf1;
+      border: 2px solid #bd938a;
+      outline: 1px solid #f5e9d8;
+      outline-offset: -5px;
+      border-radius: 24px;
       text-decoration: none;
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 19px;
-      letter-spacing: 1.5px;
-      border-radius: 2px;
-    }
-
-    .small-detail {
-      width: 35px;
-      height: 1px;
-      background: #b69b8e;
-      margin: 30px auto 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      letter-spacing: 3px;
     }
 
     @media (max-width: 480px) {
-      .initials { font-size: 68px; }
-      .message { font-size: 21px; }
-      .guest { font-size: 40px; }
-      .inner { padding: 35px 14px; }
+      .inner { min-height: 760px; padding: 30px 15px; }
+      .subtitle { font-size: 15px; letter-spacing: 2.5px; }
+      .message { font-size: 29px; }
+      .button { font-size: 19px; letter-spacing: 2px; }
     }
   </style>
 </head>
@@ -122,7 +136,7 @@
 
       <div class="initials">D & C</div>
 
-      <div class="ornament"></div>
+      <div class="ornament">♥</div>
 
       <div class="subtitle">
         Tenemos algo especial para ti
@@ -135,11 +149,11 @@
       <div class="guest">Joseph y July</div>
 
       <a class="button"
-         href="https://invitacionesboda.rubenespinosa380.workers.dev/Boda%20DyC%20Milo%20y%20July">
-        Abrir mi invitación
+         href="https://invitacionesboda.rubenespinosa380.workers.dev/Boda%20DyC%20Milo%20y%20July.html">
+        ABRIR MI INVITACIÓN
       </a>
 
-      <div class="small-detail"></div>
+      <div class="ornament">♥</div>
 
     </div>
   </main>
